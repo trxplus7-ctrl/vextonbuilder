@@ -1,0 +1,6 @@
+{
+  "name": "VEXTON BUILDER",
+  "description": "AI WebApp Creator — describe any web application in natural language and generate, preview, edit, save, and export multi-file projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
